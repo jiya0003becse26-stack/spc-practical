@@ -1,0 +1,97 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 30
+Menu-Driven String Operations
+============================================================================
+
+AIM
+---
+To perform common string operations such as length, copy, concatenation and comparison using standard library functions.
+
+THEORY / KEY CONCEPT
+---------------------
+A C string is a character array terminated by the null character \0. string.h provides strlen(), strcpy(), strcat() and strcmp(). Destination arrays must have enough space.
+
+ALGORITHM
+---------
+1. Display a menu
+2. Read two strings
+3. Use switch-case to select an operation
+4. Check destination capacity before concatenation
+5. Display the selected result
+
+C PROGRAM
+---------
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    char first[100], second[100], copy[100], joined[200];
+    int choice;
+    printf("Enter first string (no spaces): ");
+    scanf("%99s", first);
+    printf("Enter second string (no spaces): ");
+    scanf("%99s", second);
+    printf("1.Length  2.Copy  3.Concatenate  4.Compare\n");
+    printf("Enter choice: ");
+    scanf("%d", &choice);
+    switch (choice) {
+        case 1:
+            printf("Length = %zu\n", strlen(first));
+            break;
+        case 2:
+            strcpy(copy, first);
+            printf("Copied string = %s\n", copy);
+            break;
+        case 3:
+            strcpy(joined, first);
+            if (strlen(first) + strlen(second) < sizeof(joined)) {
+                strcat(joined, second);
+                printf("Concatenated = %s\n", joined);
+            } else printf("Insufficient space.\n");
+            break;
+        case 4:
+            if (strcmp(first, second) == 0) printf("Strings are equal.\n");
+            else printf("Strings are different.\n");
+            break;
+        default: printf("Invalid choice.\n");
+    }
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter first string (no spaces): Hello
+Enter second string (no spaces): World
+1.Length  2.Copy  3.Concatenate  4.Compare
+Enter choice: 3
+Concatenated = HelloWorld
+
+EXPLANATION
+-----------
+strlen() returns the number of characters, strcpy() copies a string, strcat() appends one string to another, and strcmp() compares two strings. The concatenation case checks available capacity before appending. The sample uses single-word input.
+
+RESULT
+------
+The program for Experiment 30 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

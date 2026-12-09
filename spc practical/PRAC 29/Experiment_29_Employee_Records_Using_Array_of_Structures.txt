@@ -1,0 +1,85 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 29
+Employee Records Using Array of Structures
+============================================================================
+
+AIM
+---
+To store and display the details of multiple employees using an array of structures.
+
+THEORY / KEY CONCEPT
+---------------------
+An array of structures stores multiple records of the same structure type. Each array element represents one employee and contains that employee’s ID, name and salary.
+
+ALGORITHM
+---------
+1. Define Employee structure
+2. Read number of employees
+3. Accept each employee record into an array
+4. Loop through the array and display each record
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+struct Employee {
+    int id;
+    char name[50];
+    float salary;
+};
+
+int main(void)
+{
+    struct Employee e[50];
+    int n, i;
+    printf("Enter number of employees (max 50): ");
+    scanf("%d", &n);
+    if (n < 1 || n > 50) return 0;
+    for (i = 0; i < n; i++) {
+        printf("Enter ID, name and salary for employee %d: ", i + 1);
+        scanf("%d %49s %f", &e[i].id, e[i].name, &e[i].salary);
+    }
+    printf("\nEmployee Records\n");
+    for (i = 0; i < n; i++)
+        printf("ID: %d | Name: %s | Salary: %.2f\n",
+               e[i].id, e[i].name, e[i].salary);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter number of employees (max 50): 2
+Enter ID, name and salary for employee 1: 101 Aman 25000
+Enter ID, name and salary for employee 2: 102 Riya 30000
+Employee Records
+ID: 101 | Name: Aman | Salary: 25000.00
+ID: 102 | Name: Riya | Salary: 30000.00
+
+EXPLANATION
+-----------
+The array e stores up to 50 Employee records. The first loop accepts records and the second loop prints them. Each employee is accessed using e[i].member.
+
+RESULT
+------
+The program for Experiment 29 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

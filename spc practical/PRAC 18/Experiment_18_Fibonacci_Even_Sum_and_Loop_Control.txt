@@ -1,0 +1,81 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 18
+Fibonacci, Even Sum and Loop Control
+============================================================================
+
+AIM
+---
+To practise loop control by generating Fibonacci terms and calculating the sum of even numbers in a range.
+
+THEORY / KEY CONCEPT
+---------------------
+break terminates a loop and continue skips the remaining statements in the current iteration. These statements alter normal iteration flow.
+
+ALGORITHM
+---------
+1. Read limit N
+2. Generate Fibonacci terms not exceeding N using while
+3. Loop from 1 to N
+4. Use continue to skip odd values
+5. Add and display even values
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int n, i;
+    int first = 0, second = 1, next;
+    int evenSum = 0;
+    printf("Enter limit: ");
+    scanf("%d", &n);
+    printf("Fibonacci terms: ");
+    while (first <= n) {
+        printf("%d ", first);
+        next = first + second;
+        first = second;
+        second = next;
+    }
+    for (i = 1; i <= n; i++) {
+        if (i % 2 != 0) continue;
+        evenSum += i;
+    }
+    printf("\nSum of even numbers = %d\n", evenSum);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter limit: 10
+Fibonacci terms: 0 1 1 2 3 5 8
+Sum of even numbers = 30
+
+EXPLANATION
+-----------
+The while loop prints Fibonacci terms not exceeding N. In the for loop, continue skips odd numbers, so only even values are added to evenSum.
+
+RESULT
+------
+The program for Experiment 18 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

@@ -1,0 +1,72 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 09
+Evaluation of Mathematical Expressions
+============================================================================
+
+AIM
+---
+To evaluate mathematical expressions using arithmetic operators and variables.
+
+THEORY / KEY CONCEPT
+---------------------
+C follows operator precedence and associativity. Multiplication and division are evaluated before addition and subtraction unless parentheses change the order. Variables must be initialized before use.
+
+ALGORITHM
+---------
+1. Initialize numeric variables
+2. Evaluate expressions with and without parentheses
+3. Display each result
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int a = 10, b = 5, c = 2;
+    float x = 10.0f, y = 3.0f;
+
+    printf("a + b * c = %d\n", a + b * c);
+    printf("(a + b) * c = %d\n", (a + b) * c);
+    printf("a - b / c = %d\n", a - b / c);
+    printf("x / y = %.2f\n", x / y);
+    printf("(x + y) * 2 = %.2f\n", (x + y) * 2);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+a + b * c = 20
+(a + b) * c = 30
+a - b / c = 8
+x / y = 3.33
+(x + y) * 2 = 26.00
+
+EXPLANATION
+-----------
+The expressions use multiplication and division before addition unless parentheses change the order. Floating-point constants keep calculations in floating-point arithmetic.
+
+RESULT
+------
+The program for Experiment 9 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

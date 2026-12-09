@@ -1,0 +1,85 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 22
+Arrays and Matrix Addition
+============================================================================
+
+AIM
+---
+To store elements in arrays and add two matrices using two-dimensional arrays.
+
+THEORY / KEY CONCEPT
+---------------------
+An array stores multiple values of the same data type under one name. A two-dimensional array represents a matrix. Matrix addition adds elements at corresponding row and column positions.
+
+ALGORITHM
+---------
+1. Read matrix dimensions
+2. Read elements of matrix A and B
+3. Add corresponding elements into sum
+4. Display the resulting matrix
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int a[10][10], b[10][10], sum[10][10];
+    int r, c, i, j;
+    printf("Enter rows and columns (max 10): ");
+    scanf("%d %d", &r, &c);
+    if (r < 1 || r > 10 || c < 1 || c > 10) return 0;
+    printf("Enter first matrix:\n");
+    for (i = 0; i < r; i++)
+        for (j = 0; j < c; j++) scanf("%d", &a[i][j]);
+    printf("Enter second matrix:\n");
+    for (i = 0; i < r; i++)
+        for (j = 0; j < c; j++) scanf("%d", &b[i][j]);
+    for (i = 0; i < r; i++) {
+        for (j = 0; j < c; j++) {
+            sum[i][j] = a[i][j] + b[i][j];
+            printf("%d ", sum[i][j]);
+        }
+        printf("\n");
+    }
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter rows and columns (max 10): 2 2
+Enter first matrix:
+1 2 3 4
+Enter second matrix:
+5 6 7 8
+6 8
+10 12
+
+EXPLANATION
+-----------
+The nested loops read both matrices. Another pair of nested loops adds corresponding elements and stores each result in sum[i][j]. Both matrices must have identical dimensions.
+
+RESULT
+------
+The program for Experiment 22 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

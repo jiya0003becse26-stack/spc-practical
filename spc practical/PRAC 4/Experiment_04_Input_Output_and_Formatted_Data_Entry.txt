@@ -1,0 +1,84 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 04
+Input, Output and Formatted Data Entry
+============================================================================
+
+AIM
+---
+To accept a user’s name, age and marks in three subjects and display the details in a formatted manner.
+
+THEORY / KEY CONCEPT
+---------------------
+scanf() reads formatted input and printf() displays formatted output. Common format specifiers include %s for strings, %d for integers and %f for floating-point values.
+
+ALGORITHM
+---------
+1. Declare variables
+2. Read name, age and three marks
+3. Calculate total and average
+4. Display all details
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    char name[50];
+    int age;
+    float m1, m2, m3, total, average;
+
+    printf("Enter name (no spaces): ");
+    scanf("%49s", name);
+    printf("Enter age: ");
+    scanf("%d", &age);
+    printf("Enter marks in three subjects: ");
+    scanf("%f %f %f", &m1, &m2, &m3);
+
+    total = m1 + m2 + m3;
+    average = total / 3.0f;
+    printf("\nStudent Details\n");
+    printf("Name: %s\nAge: %d\n", name, age);
+    printf("Total: %.2f\nAverage: %.2f\n", total, average);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter name (no spaces): Sid
+Enter age: 19
+Enter marks in three subjects: 85 90 80
+Student Details
+Name: Sid
+Age: 19
+Total: 255.00
+Average: 85.00
+
+EXPLANATION
+-----------
+The program reads the student details, adds the three marks and divides by three to obtain the average. The width limit in %49s prevents writing beyond the name array. The example accepts a single-word name.
+
+RESULT
+------
+The program for Experiment 4 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

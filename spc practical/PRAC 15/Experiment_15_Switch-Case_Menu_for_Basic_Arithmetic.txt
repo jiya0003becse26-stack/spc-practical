@@ -1,0 +1,82 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 15
+Switch-Case Menu for Basic Arithmetic
+============================================================================
+
+AIM
+---
+To perform basic arithmetic operations using a menu-driven switch-case statement.
+
+THEORY / KEY CONCEPT
+---------------------
+switch-case is useful when one expression is compared against fixed choices. Each case represents an operation. break exits the switch after the selected operation.
+
+ALGORITHM
+---------
+1. Display operation menu
+2. Read choice and two numbers
+3. Use switch to perform the selected operation
+4. Check division by zero
+5. Display result
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int choice;
+    float a, b;
+    printf("1.Add  2.Subtract  3.Multiply  4.Divide\n");
+    printf("Enter choice: ");
+    scanf("%d", &choice);
+    printf("Enter two numbers: ");
+    scanf("%f %f", &a, &b);
+    switch (choice) {
+        case 1: printf("Result = %.2f\n", a + b); break;
+        case 2: printf("Result = %.2f\n", a - b); break;
+        case 3: printf("Result = %.2f\n", a * b); break;
+        case 4:
+            if (b == 0) printf("Division by zero is not allowed.\n");
+            else printf("Result = %.2f\n", a / b);
+            break;
+        default: printf("Invalid choice.\n");
+    }
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+1.Add  2.Subtract  3.Multiply  4.Divide
+Enter choice: 1
+Enter two numbers: 12 4
+Result = 16.00
+
+EXPLANATION
+-----------
+The integer choice selects one case. Each case performs one operation. The division case validates the second number to avoid division by zero. default handles unsupported choices.
+
+RESULT
+------
+The program for Experiment 15 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

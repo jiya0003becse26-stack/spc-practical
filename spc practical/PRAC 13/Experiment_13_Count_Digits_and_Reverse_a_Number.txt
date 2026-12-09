@@ -1,0 +1,77 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 13
+Count Digits and Reverse a Number
+============================================================================
+
+AIM
+---
+To count the digits of an integer and display its reverse.
+
+THEORY / KEY CONCEPT
+---------------------
+The remainder operator (%) extracts the last digit. Integer division by 10 removes the last digit. Repeating these operations enables digit counting and reversal.
+
+ALGORITHM
+---------
+1. Read an integer
+2. Keep a copy of the number
+3. Use do-while to extract digits
+4. Increase count and append each digit to reverse
+5. Display count and reverse
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int n, temp, count = 0, digit;
+    long long reverse = 0;
+    printf("Enter an integer: ");
+    scanf("%d", &n);
+    temp = n;
+    do {
+        digit = temp % 10;
+        reverse = reverse * 10 + digit;
+        count++;
+        temp /= 10;
+    } while (temp != 0);
+    printf("Number of digits = %d\n", count);
+    printf("Reverse = %lld\n", reverse);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter an integer: 12340
+Number of digits = 5
+Reverse = 4321
+
+EXPLANATION
+-----------
+The do-while loop also handles input zero as a one-digit number. Each iteration appends the extracted digit to reverse and removes that digit from the working copy. Leading zeroes are not represented in an integer reverse.
+
+RESULT
+------
+The program for Experiment 13 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

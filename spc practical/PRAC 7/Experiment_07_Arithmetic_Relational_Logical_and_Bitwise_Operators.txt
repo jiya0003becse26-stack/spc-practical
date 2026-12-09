@@ -1,0 +1,85 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 07
+Arithmetic, Relational, Logical and Bitwise Operators
+============================================================================
+
+AIM
+---
+To implement arithmetic, relational, logical, assignment, increment/decrement and bitwise operations.
+
+THEORY / KEY CONCEPT
+---------------------
+Arithmetic operators calculate values; relational operators compare values; logical operators combine conditions; bitwise operators manipulate individual bits.
+
+ALGORITHM
+---------
+1. Initialize two integer operands
+2. Evaluate arithmetic and comparison expressions
+3. Evaluate logical and bitwise expressions
+4. Display results
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int a = 12, b = 5;
+    printf("a + b = %d\n", a + b);
+    printf("a - b = %d\n", a - b);
+    printf("a * b = %d\n", a * b);
+    printf("a / b = %d\n", a / b);
+    printf("a %% b = %d\n", a % b);
+    printf("a > b = %d\n", a > b);
+    printf("a == b = %d\n", a == b);
+    printf("(a > 0 && b > 0) = %d\n", a > 0 && b > 0);
+    printf("(a < 0 || b > 0) = %d\n", a < 0 || b > 0);
+    printf("a & b = %d\n", a & b);
+    printf("a | b = %d\n", a | b);
+    printf("a ^ b = %d\n", a ^ b);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+a + b = 17
+a - b = 7
+a * b = 60
+a / b = 2
+a % b = 2
+a > b = 1
+a == b = 0
+(a > 0 && b > 0) = 1
+(a < 0 || b > 0) = 1
+a & b = 4
+a | b = 13
+a ^ b = 9
+
+EXPLANATION
+-----------
+A true comparison is represented by 1 and false by 0. Logical AND is true only when both conditions are true. Bitwise operators act on the binary representation of the operands.
+
+RESULT
+------
+The program for Experiment 7 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

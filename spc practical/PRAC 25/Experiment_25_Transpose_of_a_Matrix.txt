@@ -1,0 +1,81 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 25
+Transpose of a Matrix
+============================================================================
+
+AIM
+---
+To find and display the transpose of a matrix using a two-dimensional array.
+
+THEORY / KEY CONCEPT
+---------------------
+The transpose is obtained by interchanging rows and columns. If A has m rows and n columns, its transpose has n rows and m columns. A[i][j] becomes T[j][i].
+
+ALGORITHM
+---------
+1. Read matrix dimensions and elements
+2. Assign t[j][i] = a[i][j]
+3. Display transpose using reversed dimensions
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int a[10][10], t[10][10];
+    int r, c, i, j;
+    printf("Enter rows and columns: ");
+    scanf("%d %d", &r, &c);
+    if (r < 1 || r > 10 || c < 1 || c > 10) return 0;
+    printf("Enter matrix elements:\n");
+    for (i = 0; i < r; i++)
+        for (j = 0; j < c; j++) scanf("%d", &a[i][j]);
+    for (i = 0; i < r; i++)
+        for (j = 0; j < c; j++) t[j][i] = a[i][j];
+    printf("Transpose:\n");
+    for (j = 0; j < c; j++) {
+        for (i = 0; i < r; i++) printf("%d ", t[j][i]);
+        printf("\n");
+    }
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter rows and columns: 2 3
+Enter matrix elements:
+1 2 3 4 5 6
+Transpose:
+1 4
+2 5
+3 6
+
+EXPLANATION
+-----------
+The assignment t[j][i] = a[i][j] swaps row and column indices. The output loops use the reversed dimensions.
+
+RESULT
+------
+The program for Experiment 25 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

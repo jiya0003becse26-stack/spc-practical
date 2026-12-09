@@ -1,0 +1,85 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 10
+Grade Calculation Using if-else and switch
+============================================================================
+
+AIM
+---
+To calculate a student’s grade using an if-else ladder and display a remark using switch-case.
+
+THEORY / KEY CONCEPT
+---------------------
+The if-else ladder selects a block based on ranges. switch-case selects among fixed integral or character cases. break prevents fall-through into the next case.
+
+ALGORITHM
+---------
+1. Read marks out of 100
+2. Validate the range
+3. Assign a grade using if-else
+4. Use switch to display a remark
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int marks;
+    char grade;
+    printf("Enter marks (0-100): ");
+    scanf("%d", &marks);
+    if (marks < 0 || marks > 100) {
+        printf("Invalid marks\n");
+        return 0;
+    }
+    if (marks >= 90) grade = 'A';
+    else if (marks >= 75) grade = 'B';
+    else if (marks >= 60) grade = 'C';
+    else if (marks >= 40) grade = 'D';
+    else grade = 'F';
+
+    printf("Grade: %c\n", grade);
+    switch (grade) {
+        case 'A': printf("Excellent\n"); break;
+        case 'B': printf("Very good\n"); break;
+        case 'C': printf("Good\n"); break;
+        case 'D': printf("Pass\n"); break;
+        default: printf("Needs improvement\n");
+    }
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter marks (0-100): 86
+Grade: B
+Very good
+
+EXPLANATION
+-----------
+The if-else ladder checks mark ranges from highest to lowest. The grade variable is then used in switch-case to print the corresponding remark. Input validation rejects marks outside 0–100.
+
+RESULT
+------
+The program for Experiment 10 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

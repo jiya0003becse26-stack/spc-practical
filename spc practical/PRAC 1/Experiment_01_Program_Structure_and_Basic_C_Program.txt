@@ -1,0 +1,63 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 01
+Program Structure and Basic C Program
+============================================================================
+
+AIM
+---
+To understand the basic structure of a C program and write, compile, and execute a simple program.
+
+THEORY / KEY CONCEPT
+---------------------
+A C program contains header declarations, the main() function, executable statements and a return statement. Execution begins at main(). printf() displays output.
+
+ALGORITHM
+---------
+1. Start
+2. Include stdio.h
+3. Define main()
+4. Display a message using printf()
+5. Return 0 and stop
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    printf("Hello, C!\n");
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Hello, C!
+
+EXPLANATION
+-----------
+stdio.h declares standard input/output functions. main() is the program entry point. printf() prints the message and \n moves the cursor to the next line. return 0 indicates successful execution.
+
+RESULT
+------
+The program for Experiment 1 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

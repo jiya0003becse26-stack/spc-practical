@@ -1,0 +1,83 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 20
+User-Defined Functions
+============================================================================
+
+AIM
+---
+To create and call user-defined functions for addition, subtraction, multiplication and division.
+
+THEORY / KEY CONCEPT
+---------------------
+A function is a named block of code that performs a task. It may accept parameters and return a value. Function prototypes inform the compiler about return types and parameters.
+
+ALGORITHM
+---------
+1. Declare function prototypes
+2. Read two numbers
+3. Call the four arithmetic functions
+4. Display returned values
+5. Handle division by zero
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+float add(float, float);
+float subtract(float, float);
+float multiply(float, float);
+float divide(float, float);
+
+int main(void)
+{
+    float a, b;
+    printf("Enter two numbers: ");
+    scanf("%f %f", &a, &b);
+    printf("Addition = %.2f\n", add(a, b));
+    printf("Subtraction = %.2f\n", subtract(a, b));
+    printf("Multiplication = %.2f\n", multiply(a, b));
+    if (b != 0) printf("Division = %.2f\n", divide(a, b));
+    else printf("Division is undefined for zero divisor.\n");
+    return 0;
+}
+float add(float x, float y) { return x + y; }
+float subtract(float x, float y) { return x - y; }
+float multiply(float x, float y) { return x * y; }
+float divide(float x, float y) { return x / y; }
+
+SAMPLE OUTPUT
+-------------
+Enter two numbers: 12 4
+Addition = 16.00
+Subtraction = 8.00
+Multiplication = 48.00
+Division = 3.00
+
+EXPLANATION
+-----------
+Each arithmetic operation is implemented as a separate function. main() passes two values as arguments and prints the values returned by the functions. The divisor is checked before calling divide().
+
+RESULT
+------
+The program for Experiment 20 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

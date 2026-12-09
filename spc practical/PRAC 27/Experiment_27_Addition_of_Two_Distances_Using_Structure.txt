@@ -1,0 +1,79 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 27
+Addition of Two Distances Using Structure
+============================================================================
+
+AIM
+---
+To add two distances expressed in metres and centimetres using a structure.
+
+THEORY / KEY CONCEPT
+---------------------
+A structure represents a compound value containing related fields. When adding distances, centimetres are normalized so that every 100 centimetres become one metre.
+
+ALGORITHM
+---------
+1. Define Distance with metres and centimetres
+2. Read two distances
+3. Add metres and centimetres separately
+4. Carry complete hundreds of centimetres into metres
+5. Display normalized result
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+struct Distance {
+    int metre;
+    int centimetre;
+};
+
+int main(void)
+{
+    struct Distance d1, d2, sum;
+    printf("Enter first distance (m cm): ");
+    scanf("%d %d", &d1.metre, &d1.centimetre);
+    printf("Enter second distance (m cm): ");
+    scanf("%d %d", &d2.metre, &d2.centimetre);
+    sum.metre = d1.metre + d2.metre;
+    sum.centimetre = d1.centimetre + d2.centimetre;
+    sum.metre += sum.centimetre / 100;
+    sum.centimetre %= 100;
+    printf("Sum = %d m %d cm\n", sum.metre, sum.centimetre);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter first distance (m cm): 5 75
+Enter second distance (m cm): 3 50
+Sum = 9 m 25 cm
+
+EXPLANATION
+-----------
+The two fields are added separately. Integer division by 100 transfers complete metres from the centimetre total, while the remainder operator keeps centimetres below 100.
+
+RESULT
+------
+The program for Experiment 27 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

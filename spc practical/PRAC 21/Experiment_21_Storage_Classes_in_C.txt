@@ -1,0 +1,80 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 21
+Storage Classes in C
+============================================================================
+
+AIM
+---
+To demonstrate the use of automatic, static, register and external storage classes in C.
+
+THEORY / KEY CONCEPT
+---------------------
+Storage classes influence scope, lifetime and storage characteristics. auto is the default for local variables; static preserves a local value between calls; register requests fast access; extern refers to a global variable defined elsewhere.
+
+ALGORITHM
+---------
+1. Declare a global variable
+2. Demonstrate an automatic local variable
+3. Call a function with a static local variable twice
+4. Declare a register variable
+5. Display the global variable
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int globalValue = 100;
+
+void showStatic(void)
+{
+    static int calls = 0;
+    calls++;
+    printf("Static calls = %d\n", calls);
+}
+
+int main(void)
+{
+    auto int localValue = 10;
+    register int i;
+    extern int globalValue;
+    printf("Automatic local = %d\n", localValue);
+    for (i = 1; i <= 2; i++) showStatic();
+    printf("External global = %d\n", globalValue);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Automatic local = 10
+Static calls = 1
+Static calls = 2
+External global = 100
+
+EXPLANATION
+-----------
+The automatic local variable exists within main(). The static variable calls retains its value between calls to showStatic(). The global variable can be accessed by functions in the same source file. register is a request, not a guarantee.
+
+RESULT
+------
+The program for Experiment 21 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

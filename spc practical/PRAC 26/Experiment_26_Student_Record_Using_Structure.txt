@@ -1,0 +1,83 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 26
+Student Record Using Structure
+============================================================================
+
+AIM
+---
+To define a structure for storing and displaying student information.
+
+THEORY / KEY CONCEPT
+---------------------
+A structure is a user-defined data type that groups related variables of different data types under one name. Members are accessed using the dot (.) operator.
+
+ALGORITHM
+---------
+1. Define Student with roll, name and marks
+2. Read student details
+3. Calculate average marks
+4. Display the complete record
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+struct Student {
+    int roll;
+    char name[50];
+    float marks[3];
+};
+
+int main(void)
+{
+    struct Student s;
+    int i;
+    float total = 0.0f;
+    printf("Enter roll number and name: ");
+    scanf("%d %49s", &s.roll, s.name);
+    printf("Enter marks in three subjects: ");
+    for (i = 0; i < 3; i++) {
+        scanf("%f", &s.marks[i]);
+        total += s.marks[i];
+    }
+    printf("Roll: %d\nName: %s\n", s.roll, s.name);
+    printf("Average: %.2f\n", total / 3.0f);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter roll number and name: 101 Sid
+Enter marks in three subjects: 80 90 85
+Roll: 101
+Name: Sid
+Average: 85.00
+
+EXPLANATION
+-----------
+The Student structure groups roll, name and marks into one record. The dot operator accesses each member. A loop reads the three marks and calculates their average.
+
+RESULT
+------
+The program for Experiment 26 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

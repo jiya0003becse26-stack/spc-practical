@@ -1,0 +1,77 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 06
+Type Modifiers, sizeof() and Arithmetic Operations
+============================================================================
+
+AIM
+---
+To demonstrate type modifiers, determine data-type sizes using sizeof(), and perform arithmetic operations.
+
+THEORY / KEY CONCEPT
+---------------------
+short, long, signed and unsigned modify integer types. sizeof() returns storage size in bytes. Exact sizes depend on the compiler and platform. Integer division discards the fractional part.
+
+ALGORITHM
+---------
+1. Declare modified integer types
+2. Display sizes using sizeof()
+3. Perform addition, subtraction, multiplication, division and remainder
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    short int a = 17;
+    unsigned int b = 5;
+    long int big = 100000L;
+
+    printf("Size of short int = %zu bytes\n", sizeof(a));
+    printf("Size of unsigned int = %zu bytes\n", sizeof(b));
+    printf("Size of long int = %zu bytes\n", sizeof(big));
+    printf("Addition = %d\n", a + b);
+    printf("Subtraction = %d\n", a - b);
+    printf("Multiplication = %d\n", a * b);
+    printf("Division = %d\n", a / b);
+    printf("Remainder = %d\n", a % b);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Size values depend on system
+Addition = 22
+Subtraction = 12
+Multiplication = 85
+Division = 3
+Remainder = 2
+
+EXPLANATION
+-----------
+sizeof() reports storage size in bytes; some sizes vary by implementation. Since a and b are integers, 17 / 5 performs integer division and gives 3. The % operator returns the remainder.
+
+RESULT
+------
+The program for Experiment 6 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

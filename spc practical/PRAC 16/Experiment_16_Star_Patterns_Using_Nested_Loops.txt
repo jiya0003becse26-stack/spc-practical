@@ -1,0 +1,86 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 16
+Star Patterns Using Nested Loops
+============================================================================
+
+AIM
+---
+To print basic right-angled and pyramid star patterns using nested loops.
+
+THEORY / KEY CONCEPT
+---------------------
+Nested loops are loops placed inside another loop. The outer loop controls the row; the inner loops print spaces or symbols in each row.
+
+ALGORITHM
+---------
+1. Read number of rows
+2. For each row, print increasing stars for a right triangle
+3. For each pyramid row, print leading spaces
+4. Print an odd number of stars
+5. Move to the next line
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int n, i, j;
+    printf("Enter number of rows: ");
+    scanf("%d", &n);
+    printf("Right triangle:\n");
+    for (i = 1; i <= n; i++) {
+        for (j = 1; j <= i; j++) printf("* ");
+        printf("\n");
+    }
+    printf("Pyramid:\n");
+    for (i = 1; i <= n; i++) {
+        for (j = 1; j <= n - i; j++) printf(" ");
+        for (j = 1; j <= 2 * i - 1; j++) printf("*");
+        printf("\n");
+    }
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter number of rows: 4
+Right triangle:
+* 
+* * 
+* * * 
+* * * * 
+Pyramid:
+   *
+  ***
+ *****
+*******
+
+EXPLANATION
+-----------
+The outer loop selects the current row. In the triangle, the number of stars equals the row number. In the pyramid, spaces decrease while stars increase by two in every row.
+
+RESULT
+------
+The program for Experiment 16 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

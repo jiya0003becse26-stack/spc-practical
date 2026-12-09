@@ -1,0 +1,75 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 05
+Variables, Constants and Basic Data Types
+============================================================================
+
+AIM
+---
+To declare variables of different data types, assign values and display them using suitable format specifiers.
+
+THEORY / KEY CONCEPT
+---------------------
+A variable stores a value that may change during execution. Common types include int, float, double and char. const makes an object read-only through that identifier.
+
+ALGORITHM
+---------
+1. Declare int, float, double and char variables
+2. Declare a constant
+3. Display values using matching format specifiers
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int age = 19;
+    float height = 1.75f;
+    double pi = 3.1415926535;
+    char grade = 'A';
+    const int year = 2026;
+
+    printf("Age = %d\n", age);
+    printf("Height = %.2f\n", height);
+    printf("Pi = %.10lf\n", pi);
+    printf("Grade = %c\n", grade);
+    printf("Year = %d\n", year);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Age = 19
+Height = 1.75
+Pi = 3.1415926535
+Grade = A
+Year = 2026
+
+EXPLANATION
+-----------
+The program demonstrates four fundamental data types. The const keyword prevents year from being modified through that identifier after initialization. printf() format specifiers must match the displayed values.
+
+RESULT
+------
+The program for Experiment 5 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

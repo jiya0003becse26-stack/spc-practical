@@ -1,0 +1,70 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 03
+Macros, Preprocessor Directives and Comments
+============================================================================
+
+AIM
+---
+To use #define macros and preprocessor directives and demonstrate comments in a C program.
+
+THEORY / KEY CONCEPT
+---------------------
+Preprocessor directives begin with # and are processed before compilation. #include makes declarations available; #define creates symbolic constants or function-like macros. Comments are ignored by the compiler.
+
+ALGORITHM
+---------
+1. Define PI and SQUARE(x)
+2. Declare a variable
+3. Calculate area and square
+4. Print the results
+
+C PROGRAM
+---------
+#include <stdio.h>
+#define PI 3.14159
+#define SQUARE(x) ((x) * (x))
+
+int main(void)
+{
+    float radius = 5.0f;
+    float area = PI * radius * radius;
+    int number = 6;
+    // Display calculated values
+    printf("Area = %.2f\n", area);
+    printf("Square = %d\n", SQUARE(number));
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Area = 78.54
+Square = 36
+
+EXPLANATION
+-----------
+PI is a symbolic constant. SQUARE(x) is a function-like macro. Parentheses around the parameter and full expression help avoid operator-precedence errors. A // comment documents the code.
+
+RESULT
+------
+The program for Experiment 3 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

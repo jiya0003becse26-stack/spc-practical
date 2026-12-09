@@ -1,0 +1,73 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 08
+Ternary Operator and Type Casting
+============================================================================
+
+AIM
+---
+To find the maximum of three numbers using the conditional operator and demonstrate type conversion.
+
+THEORY / KEY CONCEPT
+---------------------
+The ternary operator has the form condition ? expression1 : expression2. Type casting explicitly converts a value, such as converting an integer to float before division.
+
+ALGORITHM
+---------
+1. Read three integers
+2. Use nested ternary expressions to select the largest
+3. Cast an integer to float before division
+4. Display results
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int a, b, c, maximum;
+    int x = 7, y = 2;
+    float result;
+
+    printf("Enter three numbers: ");
+    scanf("%d %d %d", &a, &b, &c);
+    maximum = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+    result = (float)x / y;
+    printf("Maximum = %d\n", maximum);
+    printf("Floating-point division = %.2f\n", result);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter three numbers: 10 25 15
+Maximum = 25
+Floating-point division = 3.50
+
+EXPLANATION
+-----------
+The nested ternary expression compares the three values and selects the largest. Casting x to float ensures that division produces a decimal result rather than integer division.
+
+RESULT
+------
+The program for Experiment 8 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

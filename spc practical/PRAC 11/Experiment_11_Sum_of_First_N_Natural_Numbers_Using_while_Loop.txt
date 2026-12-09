@@ -1,0 +1,75 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 11
+Sum of First N Natural Numbers Using while Loop
+============================================================================
+
+AIM
+---
+To calculate the sum of the first N natural numbers using a while loop.
+
+THEORY / KEY CONCEPT
+---------------------
+A while loop repeatedly executes its body while its condition is true. The loop variable must be updated to ensure termination. The sum is also N(N+1)/2.
+
+ALGORITHM
+---------
+1. Read N
+2. Initialize i = 1 and sum = 0
+3. While i <= N, add i and increment i
+4. Display sum
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+int main(void)
+{
+    int n, i = 1;
+    long long sum = 0;
+    printf("Enter N: ");
+    scanf("%d", &n);
+    if (n < 0) {
+        printf("Enter a non-negative value.\n");
+        return 0;
+    }
+    while (i <= n) {
+        sum += i;
+        i++;
+    }
+    printf("Sum = %lld\n", sum);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter N: 5
+Sum = 15
+
+EXPLANATION
+-----------
+The loop adds 1, 2, 3, 4 and 5 to sum. i++ increases the counter, so the loop stops when i becomes greater than N. long long provides a wider range for the accumulated sum.
+
+RESULT
+------
+The program for Experiment 11 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

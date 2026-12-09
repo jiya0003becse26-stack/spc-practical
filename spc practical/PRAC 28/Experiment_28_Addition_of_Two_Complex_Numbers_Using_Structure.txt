@@ -1,0 +1,76 @@
+CHITKARA UNIVERSITY
+School of Engineering and Technology
+Department of Computer Science and Engineering
+
+STRUCTURED PROGRAMMING CONCEPTS
+Course Code: 26CSE0105
+Batch: 2026
+
+STUDENT DETAILS
+Name: Sidharth
+Roll No.: 2610990196
+Programme: BE Computer Science & Engineering
+Group: G13
+Semester: 1st
+Faculty: Dr. Arjun Puri
+
+============================================================================
+EXPERIMENT NO. 28
+Addition of Two Complex Numbers Using Structure
+============================================================================
+
+AIM
+---
+To add two complex numbers using a user-defined structure.
+
+THEORY / KEY CONCEPT
+---------------------
+A complex number has a real part and an imaginary part and is written as a + bi. Addition is performed by adding real parts and imaginary parts separately.
+
+ALGORITHM
+---------
+1. Define Complex with real and imaginary members
+2. Read two complex numbers
+3. Add corresponding components
+4. Display the resulting complex number
+
+C PROGRAM
+---------
+#include <stdio.h>
+
+struct Complex {
+    float real;
+    float imag;
+};
+
+int main(void)
+{
+    struct Complex c1, c2, sum;
+    printf("Enter first complex number (real imag): ");
+    scanf("%f %f", &c1.real, &c1.imag);
+    printf("Enter second complex number (real imag): ");
+    scanf("%f %f", &c2.real, &c2.imag);
+    sum.real = c1.real + c2.real;
+    sum.imag = c1.imag + c2.imag;
+    printf("Sum = %.2f %+.2fi\n", sum.real, sum.imag);
+    return 0;
+}
+
+SAMPLE OUTPUT
+-------------
+Enter first complex number (real imag): 2 3
+Enter second complex number (real imag): 4 -1
+Sum = 6.00 +2.00i
+
+EXPLANATION
+-----------
+The structure stores the real and imaginary components. The program adds corresponding components and uses %+.2f to display the sign of the imaginary part.
+
+RESULT
+------
+The program for Experiment 28 was studied and its logic was demonstrated using the sample input and output shown above.
+
+Date: ____________________
+Faculty Signature: ____________________
+
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196

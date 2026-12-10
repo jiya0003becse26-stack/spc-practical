@@ -7,8 +7,8 @@ Course Code: 26CSE0105
 Batch: 2026
 
 STUDENT DETAILS
-Name: Sidharth
-Roll No.: 2610990196
+Name: Jiya
+Roll No.: 2610990003
 Programme: BE Computer Science & Engineering
 Group: G13
 Semester: 1st

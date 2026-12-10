@@ -7,8 +7,8 @@ Course Code: 26CSE0105
 Batch: 2026
 
 STUDENT DETAILS
-Name: Sidharth
-Roll No.: 2610990196
+Name: jiya
+Roll No.: 2610990003
 Programme: BE Computer Science & Engineering
 Group: G13
 Semester: 1st
@@ -84,4 +84,4 @@ The program for Experiment 24 was studied and its logic was demonstrated using t
 Date: ____________________
 Faculty Signature: ____________________
 
-CHITKARA UNIVERSITY | SPC | 26CSE0105 | Sidharth | 2610990196
+CHITKARA UNIVERSITY | SPC | 26CSE0105 | jiya | 2610990003
